@@ -41,7 +41,6 @@ python make_paper4_fig1.py
 ## Citation
 ```bibtex
 @misc{Nagata2026_Paper4,
-@misc{Nagata2026_Paper4,
   author       = {Nagata, K.},
   title        = {{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}},
   year         = {2026},
