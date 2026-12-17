@@ -1,0 +1,52 @@
+# Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity (CCG 2.0 — Paper IV)
+
+[![License: MIT](https://shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## Overview
+This repository contains the manuscript (`paper4.tex`, `paper4.pdf`) and reproducible Python verification pipeline (`make_paper4_fig1.py`) for **Paper IV** of the **Computational Complexity Gravity (CCG 2.0)** tetralogy.
+
+Building upon the relativistic scalar-khronon effective field theory established in Paper III, this work derives the parameter-free bounded transition function $\mu_d(z)$ from a holographic grand partition function in $D = d + 1$ spacetime dimensions:
+
+$$\mathcal{Z}_d(z) = d + (d+1)z \implies \mu_d(z) = \frac{d + (d+1)z}{(d+1)(1+z)}, \qquad \Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}.$$
+
+![Universal Data Collapse](paper4_universal_collapse.png)
+## Key Results
+* **Statistical-Mechanical Derivation:** Counting $d$ spatial vacuum modes ($w_{\mathrm{vac}}=1$) and $d+1$ spacetime matter-excited modes ($w_{\mathrm{mat}}=z$) yields $\Gamma_{\mathrm{th}} = 4/3$ for $d=3$ without ad hoc tuning.
+* **Tangherlini Black Hole Consistency:** Preserves Bekenstein–Hawking area entropy $S_{\mathrm{BH}} = A_{d-1}/(4G_N^{(D)}\hbar)$ across all $d \ge 3$ ($z_H \sim 10^{22}$ for $M \sim M_\odot$).
+* **Universal Data Collapse:** Both sub-parsec **Gaia DR4 ultra-wide binaries** ($\tilde{\eta}_{\mathrm{obs}} = 0.824 \pm 0.140$ at $\tilde{z} \approx 0.214$) and **175 SPARC galaxies** ($N=3,389$ points) collapse onto the single master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$.
+
+## Reproducibility
+Run the verification script to regenerate Figure 1 (`paper4_universal_collapse.png`) directly from the official SPARC dataset:
+
+```bash
+pip install numpy pandas scipy matplotlib
+python make_paper4_fig1.py
+```
+
+## Repository Structure
+* `paper4.pdf` / `paper4.tex` — REVTeX 4.2 manuscript.
+* `make_paper4_fig1.py` — Standalone script for theoretical & empirical data collapse.
+* `paper4_universal_collapse.png` — High-resolution (300 dpi) two-panel Figure 1.
+* `ccg_data/sparc_table2_tsv.txt` — Official SPARC mass models (Lelli et al. 2016).
+
+## CCG 2.0 Tetralogy Series
+
+| Paper | Scale / Focus | Repository | Zenodo DOI |
+| :--- | :--- | :--- | :--- |
+| **Paper I** | Sub-parsec Gaia DR4 Wide Binaries | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) | `10.5281/zenodo.25240680` |
+| **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
+| **Paper III** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
+| **Paper IV** | Statistical Mechanics & Data Collapse | **This Repository** | *Archived via GitHub–Zenodo* |
+
+## Citation
+```bibtex
+@misc{Nagata2026_Paper4,
+  author       = {Nagata, K.},
+  title        = {{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}},
+  year         = {2026},
+  publisher    = {Zenodo / GitHub},
+  howpublished = {\url{https://github.com/luhne-1/ccg-statistical-mechanics-universality}} }
+```
+
+## License
+This project is licensed under the MIT License. Empirical galaxy data is sourced from the SPARC database (Lelli et al. 2016, AJ, 152, 157).

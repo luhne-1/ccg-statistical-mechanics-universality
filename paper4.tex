@@ -1,0 +1,85 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx}
+\begin{document}
+\title{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}
+\author{K. Nagata}
+\affiliation{Independent Researcher}
+\date{\today}
+\begin{abstract}
+We derive the bounded transition function $\mu_d(z)$ of Computational Complexity Gravity from a holographic grand partition function $\mathcal{Z}_d(z)=d+(d+1)z$. Generalizing to $D=d+1$ dimensions preserves Tangherlini black hole thermodynamics and collapses all dimensional curves onto $\tilde{\eta}(\tilde{z})=(1+\tilde{z})^{-1}$, matching Gaia DR4 and SPARC data.
+\end{abstract}
+\maketitle
+\section{Introduction}
+In Paper~III, we demonstrated that a single relativistic scalar-khronon action unifies sub-parsec wide-binary boosts (Paper~I), high-$z$ galaxy maturation (Paper~II), and galactic rotation curves via the bounded transition function $\mu(z)=(3+4z)/[4(1+z)]$, where $z \equiv g_N/a_0$ and $a_0 \equiv cH_0/(2\pi)$ [1--3]. While this effective field theory (EFT) reproduces empirical benchmarks without free shape parameters, its microscopic origin remained phenomenological. Here, we derive $\mu_d(z)$ from a holographic grand partition function in $D=d+1$ dimensions, verify Tangherlini black hole thermodynamics, and demonstrate universal data collapse across Gaia DR4 and SPARC datasets.
+
+\section{Statistical-Mechanical Origin}
+Consider a holographic screen in $D=d+1$ spacetime dimensions executing discrete state updates. Orthogonal information-processing channels partition into $d$ degenerate spatial vacuum modes ($w_{\mathrm{vac}}=1$) and $d+1$ spacetime matter-excited modes ($w_{\mathrm{mat}}=z$, where $z=g_N/a_0 \ge 0$ measures local holographic occupancy). The grand partition function is
+\begin{equation}
+\mathcal{Z}_d(z) = \sum_{n=1}^{d} 1 + \sum_{m=1}^{d+1} z = d + (d+1)z. \label{eq:Z_d}
+\end{equation}
+By the maximum-entropy principle, the synchronization bottleneck probability per spatial channel is $P_{\mathrm{bot}}(d,z) = \mathcal{Z}_d(z)^{-1}$. Within entropic gravity, complexity overhead adds $\Delta S_{\mathrm{comp}} = \Delta S_{\mathrm{GR}} P_{\mathrm{bot}}$, yielding the effective coupling
+\begin{equation}
+\frac{G_{\mathrm{eff}}(d,z)}{G_N^{(D)}} = 1 + \frac{1}{d + (d+1)z} = \frac{(d+1)(1+z)}{d + (d+1)z}, \label{eq:Geff_d}
+\end{equation}
+whose inverse uniquely gives $\mu_d(z) = [d+(d+1)z]/[(d+1)(1+z)]$. Moreover, $\ln\mathcal{Z}_d(z) = \ln d + \ln(1+\tilde{z})$ (with $\tilde{z} \equiv \frac{d+1}{d}z$) exhibits the exact logarithmic entropy structure appearing in the EFT action.
+
+
+\section{Higher-Dimensional Generalization}
+In natural units ($\hbar=c=1$), the gravitational potential $\Phi_N$ is dimensionless in all $D=d+1$ dimensions, ensuring $[g_N]=[H_0]=1$. Since the de Sitter Euclidean periodicity $\beta=2\pi/H_0$ depends only on the $(t,r)$ plane, $a_0 \equiv H_0/(2\pi)$ has mass dimension $1$ and $z=\sqrt{Y}/a_0$ remains strictly dimensionless across all $d$. Extending the Paper~III action with $8\pi G_N^{(D)} = M_{\mathrm{Pl},D}^{-(d-1)}$ gives
+\begin{equation}
+S_{\mathrm{grad}}^{(D)} = -\int d^{d+1}x\sqrt{-g}\, M_{\mathrm{Pl},D}^{d-1} a_0^2 \mathcal{J}_d(z), \label{eq:S_grad_D}
+\end{equation}
+where integrating $\mu_d(z)=\frac{1}{2z}\frac{d\mathcal{J}_d}{dz}$ yields
+\begin{equation}
+\mathcal{J}_d(z) = z^2 - \frac{2}{d+1}z + \frac{2}{d+1}\ln(1+z). \label{eq:J_d}
+\end{equation}
+The infrared enhancement saturates at $\Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}$ ($2$ for $d=1$; $3/2$ for $d=2$; $4/3$ for $d=3$) and converges to the classical mean-field limit $\Gamma_{\mathrm{th}} \to 1$ as $d \to \infty$, ruling out uncompactified macro-extra dimensions via $d=3$ observations.
+
+
+\section{Tangherlini Black Hole Thermodynamics}
+For $d \ge 3$, a $D$-dimensional Schwarzschild--Tangherlini black hole has metric function $f(r) = 1 - (r_s/r)^{d-2}$ and horizon surface gravity $g_H(d) = \kappa = \frac{(d-2)c^2}{2r_s}$. Using the Hubble radius $R_H = c/H_0$, the dimensionless horizon ratio is
+\begin{equation}
+z_H(d) = \frac{g_H(d)}{a_0} = \pi(d-2)\frac{R_H}{r_s}. \label{eq:z_H}
+\end{equation}
+For all astrophysical black holes ($r_s \ll R_H$), $z_H(d) \gg 1$ (e.g., $z_H \sim 10^{22}$ for $M \sim M_\odot$ in $d=3$). Thus, the fractional deviation $\Gamma_{\mathrm{eff}}(d,z_H) - 1 \sim \mathcal{O}(r_s/R_H)$ is negligible, preserving the Bekenstein--Hawking area entropy $S_{\mathrm{BH}} = A_{d-1}/(4G_N^{(D)}\hbar)$ and Hawking temperature across all $d \ge 3$. Notably, horizon saturation $z_H \sim \mathcal{O}(1)$ occurs only when $r_s \sim R_H$, linking black hole and cosmological holographic bounds.
+
+
+
+\section{Universal Data Collapse}
+Normalizing the relative gravitational boost by its dimensional maximum $\Delta\Gamma_{\max}(d) = 1/d$ and rescaling the coupling via $\tilde{z} \equiv \Gamma_{\mathrm{th}}(d)z = \frac{d+1}{d}z$ collapses all dimensional response curves onto a single universal master curve:
+\begin{equation}
+\tilde{\eta}(\tilde{z}) \equiv d\left[\frac{G_{\mathrm{eff}}(d,z)}{G_N^{(D)}} - 1\right] = \frac{1}{1 + \tilde{z}}, \label{eq:master}
+\end{equation}
+with half-saturation ($\tilde{\eta}=0.5$) occurring at $\tilde{z}=1$. To test Eq.~(\ref{eq:master}) in our $d=3$ universe, we map both sub-parsec Gaia DR4 ultra-wide binaries (Paper~I, where no halo dark matter exists and $\tilde{\eta}_{\mathrm{obs}} = 3[(v_{\mathrm{obs}}/v_N)^2 - 1] = 0.824 \pm 0.140$ at $\tilde{z} \approx 0.214$) and 3,389 points across 175 SPARC galaxies (Paper~III, evaluated as a conditional self-consistency check after subtracting cored $\theta$-halos fitted with fixed $\Upsilon_{\mathrm{disk}}=0.50, \Upsilon_{\mathrm{bul}}=0.70$). Both independent datasets collapse onto $(1+\tilde{z})^{-1}$ (Fig.~\ref{fig:collapse}).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{paper4_universal_collapse.png}
+\caption{\textbf{Theoretical and Empirical Universal Data Collapse in CCG 2.0.} \textbf{(a)} Rescaled gravitational boost curves across spatial dimensions $d=1, 2, 3, 10, 100$ collapse onto the dimension-independent master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$ (black solid), passing through half-saturation ($\tilde{\eta}=0.5$) at $\tilde{z}=1$. \textbf{(b)} Empirical collapse in our $d=3$ universe. Sub-parsec Gaia DR4 ultra-wide binaries (red square, $+6.24\sigma$ boost without halo dark matter) and halo-subtracted SPARC 175-galaxy binned medians (navy circles, $N=3,389$ points) align along the same master curve. Slight negative offsets at $\tilde{z} \gtrsim 3$ reflect fixed stellar mass-to-light ratios ($\Upsilon_{\mathrm{disk}}=0.50, \Upsilon_{\mathrm{bul}}=0.70$) in dense galactic cores.}
+\label{fig:collapse}
+\end{figure*}
+
+\section{Discussion and Conclusion}
+We have established a statistical-mechanical foundation for Bounded Scalar Computational Complexity Gravity (CCG 2.0). By counting orthogonal spatial vacuum modes ($d$) and spacetime matter-excited modes ($d+1$) in a holographic grand partition function $\mathcal{Z}_d(z) = d + (d+1)z$, the bounded transition function $\mu_d(z)$ emerges without ad hoc shape tuning. This framework preserves Tangherlini black hole thermodynamics in $D \ge 4$ while predicting that all dimensional gravity curves collapse onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$. Confirming that both Gaia DR4 wide binaries and SPARC rotation curves fall on this master curve completes the theoretical-to-empirical bridge of the CCG 2.0 tetralogy. Future work will derive the microscopic quantum-circuit Hamiltonian underlying $\mathcal{Z}_d(z)$.
+
+
+\begin{acknowledgments}
+The author thanks the open-access astrophysics and gravitational physics communities. Code and data are available on GitHub (\texttt{luhne-1}).
+\end{acknowledgments}
+
+\begin{thebibliography}{9}
+\bibitem{Paper1} K. Nagata, \textit{Gaia DR4 Wide Binaries}, Zenodo:10.5281/zenodo.25240680 (2026).
+\bibitem{Paper2} K. Nagata, \textit{JWST High-z Galaxies}, Zenodo:10.5281/zenodo.25129480 (2026).
+\bibitem{Paper3} K. Nagata, \textit{Unified CCG 2.0}, Zenodo:10.5281/zenodo.25293044 (2026).
+
+
+\bibitem{Skordis2021} C. Skordis and T. Z{\l}o{\'s}nik, Phys. Rev. Lett. \textbf{127}, 161302 (2021).
+\bibitem{Verlinde2011} E. Verlinde, JHEP \textbf{04}, 029 (2011).
+\bibitem{Susskind2016} L. Susskind, Fortsch. Phys. \textbf{64}, 24 (2016).
+\bibitem{Lloyd2000} S. Lloyd, Nature \textbf{406}, 1047 (2000).
+\bibitem{Tangherlini1963} F. R. Tangherlini, Nuovo Cim. \textbf{27}, 636 (1963).
+\bibitem{Lelli2016} F. Lelli, S. S. McGaugh, and J. M. Schombert, Astron. J. \textbf{152}, 157 (2016).
+\end{thebibliography}
+
+\end{document}
+
