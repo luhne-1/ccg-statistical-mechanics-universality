@@ -36,16 +36,20 @@ python make_paper4_fig1.py
 | **Paper I** | Sub-parsec Gaia DR4 Wide Binaries | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) | `10.5281/zenodo.25240680` |
 | **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
 | **Paper III** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
-| **Paper IV** | Statistical Mechanics & Data Collapse | **This Repository** | *Archived via GitHub–Zenodo* |
+| **Paper IV** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25332629`|
 
 ## Citation
 ```bibtex
 @misc{Nagata2026_Paper4,
+@misc{Nagata2026_Paper4,
   author       = {Nagata, K.},
   title        = {{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}},
   year         = {2026},
-  publisher    = {Zenodo / GitHub},
-  howpublished = {\url{https://github.com/luhne-1/ccg-statistical-mechanics-universality}} }
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25332629},
+  url          = {https://doi.org/10.5281/zenodo.25332629}
+}
+
 ```
 
 ## License
