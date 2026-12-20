@@ -6,23 +6,24 @@
 \affiliation{Independent Researcher}
 \date{\today}
 \begin{abstract}
-We derive the bounded transition function $\mu_d(z)$ of Computational Complexity Gravity from a holographic grand partition function $\mathcal{Z}_d(z)=d+(d+1)z$. Generalizing to $D=d+1$ dimensions preserves Tangherlini black hole thermodynamics and collapses all dimensional curves onto $\tilde{\eta}(\tilde{z})=(1+\tilde{z})^{-1}$, matching Gaia DR4 and SPARC data.
+We formulate the bounded transition function $\mu_d(z)$ of Computational Complexity Gravity from an effective two-sector holographic statistical ansatz, $\mathcal{Z}_d(z) = d + (d+1)z$, grounded in Lloyd's computational bound. Integrating the resulting information free energy uniquely determines the coarse-grained spatial-gradient action without free shape parameters, while generalizing to $D = d+1$ dimensions preserves Tangherlini black hole thermodynamics and collapses all dimensional curves onto $\tilde{\eta}(\tilde{z}) = (1 + \tilde{z})^{-1}$, matching Gaia DR4 and SPARC data.
 \end{abstract}
+
 \maketitle
 \section{Introduction}
-In Paper~III, we demonstrated that a single relativistic scalar-khronon action unifies sub-parsec wide-binary boosts (Paper~I), high-$z$ galaxy maturation (Paper~II), and galactic rotation curves via the bounded transition function $\mu(z)=(3+4z)/[4(1+z)]$, where $z \equiv g_N/a_0$ and $a_0 \equiv cH_0/(2\pi)$ [1--3]. While this effective field theory (EFT) reproduces empirical benchmarks without free shape parameters, its microscopic origin remained phenomenological. Here, we derive $\mu_d(z)$ from a holographic grand partition function in $D=d+1$ dimensions, verify Tangherlini black hole thermodynamics, and demonstrate universal data collapse across Gaia DR4 and SPARC datasets.
+In Paper~III, we demonstrated that a single relativistic scalar-khronon action unifies sub-parsec wide-binary boosts (Paper~I), high-$z$ galaxy maturation (Paper~II), and galactic rotation curves via the bounded transition function $\mu(z)=(3+4z)/[4(1+z)]$, where $z \equiv g_N/a_0$ and $a_0 \equiv cH_0/(2\pi)$ [1--3]. While this effective field theory (EFT) reproduces empirical benchmarks without free shape parameters, its microscopic origin remained phenomenological. Here, we formulate an effective two-sector holographic statistical ansatz in $D=d+1$ dimensions grounded in quantum circuit complexity bounds, derive the coarse-grained spatial-gradient action via thermodynamic integration, verify Tangherlini black hole thermodynamics, and demonstrate universal data collapse across Gaia DR4 and SPARC datasets.
 
 \section{Statistical-Mechanical Origin}
-Consider a holographic screen in $D=d+1$ spacetime dimensions executing discrete state updates. Orthogonal information-processing channels partition into $d$ degenerate spatial vacuum modes ($w_{\mathrm{vac}}=1$) and $d+1$ spacetime matter-excited modes ($w_{\mathrm{mat}}=z$, where $z=g_N/a_0 \ge 0$ measures local holographic occupancy). The grand partition function is
+To bridge the microscopic information-theoretic picture and the macroscopic scalar-khronon EFT without overstating the scope of a full quantum-gravity derivation, we model the boundary dynamics as an \textit{effective two-sector holographic statistical ansatz}. Consider a closed holographic screen $\mathcal{S}$ in $D=d+1$ spacetime dimensions executing discrete curvature-updating gate operations. Guided by Lloyd's computational bound and the complexity-equals-action (CA) correspondence, we identify the dimensionless computational load (fugacity) with the ratio of the local Unruh excitation rate to the cosmological de Sitter background clock rate, $z \equiv \dot{\mathcal{C}}{\mathrm{mat}}/\dot{\mathcal{C}}{\mathrm{vac}} = g_N/a_0 \ge 0$.
+Imposing a hard-core exclusion constraint (at most one collective gate update per holographic cell), each cell occupies either a static spatial vacuum-entanglement sector ($n=0$, weight $1$, degeneracy $g_0 = d$ corresponding to the $d$ spatial flux channels) or a dynamically excited spacetime matter-coupling sector ($n=1$, weight $z$, degeneracy $g_1 = d+1$ corresponding to the full relativistic spacetime bandwidth). Summing over these mutually exclusive microstates gives the grand partition function
 \begin{equation}
-\mathcal{Z}_d(z) = \sum_{n=1}^{d} 1 + \sum_{m=1}^{d+1} z = d + (d+1)z. \label{eq:Z_d}
+\mathcal{Z}d(z) = \sum{n \in \{0,1\}} g_n z^n = d + (d+1)z, \label{eq:Z_d}
 \end{equation}
-By the maximum-entropy principle, the synchronization bottleneck probability per spatial channel is $P_{\mathrm{bot}}(d,z) = \mathcal{Z}_d(z)^{-1}$. Within entropic gravity, complexity overhead adds $\Delta S_{\mathrm{comp}} = \Delta S_{\mathrm{GR}} P_{\mathrm{bot}}$, yielding the effective coupling
+and the dimensionless information free energy per cell, $\Omega_d(z) = -\ln\mathcal{Z}d(z) = -\ln[d+(d+1)z]$. Measuring the active computational load relative to the two-sector normalization capacity $(d+1)(1+z)$ yields the scale-dependent gravitational coupling function:
 \begin{equation}
-\frac{G_{\mathrm{eff}}(d,z)}{G_N^{(D)}} = 1 + \frac{1}{d + (d+1)z} = \frac{(d+1)(1+z)}{d + (d+1)z}, \label{eq:Geff_d}
+\mu_d(z) = \frac{d + (d+1)z}{(d+1)(1+z)} = 1 - \frac{1}{(d+1)(1+z)}, \label{eq:mu_d}
 \end{equation}
-whose inverse uniquely gives $\mu_d(z) = [d+(d+1)z]/[(d+1)(1+z)]$. Moreover, $\ln\mathcal{Z}_d(z) = \ln d + \ln(1+\tilde{z})$ (with $\tilde{z} \equiv \frac{d+1}{d}z$) exhibits the exact logarithmic entropy structure appearing in the EFT action.
-
+whose inverse gives the local gravitational enhancement factor $G{\mathrm{eff}}(d,z)/G_N^{(D)} = 1 + [d+(d+1)z]^{-1}$. While a complete first-principles derivation of the temporal dust sector $\mathcal{F}_{\mathrm{dust}}(X)$ from microscopic circuit dynamics remains an open problem for future work, Eq.~(\ref{eq:Z_d}) rigidly determines the macroscopic action of the quasi-static spatial-gradient sector.
 
 \section{Higher-Dimensional Generalization}
 In natural units ($\hbar=c=1$), the gravitational potential $\Phi_N$ is dimensionless in all $D=d+1$ dimensions, ensuring $[g_N]=[H_0]=1$. Since the de Sitter Euclidean periodicity $\beta=2\pi/H_0$ depends only on the $(t,r)$ plane, $a_0 \equiv H_0/(2\pi)$ has mass dimension $1$ and $z=\sqrt{Y}/a_0$ remains strictly dimensionless across all $d$. Extending the Paper~III action with $8\pi G_N^{(D)} = M_{\mathrm{Pl},D}^{-(d-1)}$ gives
@@ -33,7 +34,7 @@ where integrating $\mu_d(z)=\frac{1}{2z}\frac{d\mathcal{J}_d}{dz}$ yields
 \begin{equation}
 \mathcal{J}_d(z) = z^2 - \frac{2}{d+1}z + \frac{2}{d+1}\ln(1+z). \label{eq:J_d}
 \end{equation}
-The infrared enhancement saturates at $\Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}$ ($2$ for $d=1$; $3/2$ for $d=2$; $4/3$ for $d=3$) and converges to the classical mean-field limit $\Gamma_{\mathrm{th}} \to 1$ as $d \to \infty$, ruling out uncompactified macro-extra dimensions via $d=3$ observations.
+The infrared enhancement saturates at $\Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}$ ($2$ for $d=1$; $3/2$ for $d=2$; $4/3$ for $d=3$) and converges to the classical mean-field limit $\Gamma_{\mathrm{th}} \to 1$ as $d \to \infty$, ruling out uncompactified macro-extra dimensions via $d=3$ observations. Remarkably, Eq.~(\ref{eq:J_d}) emerges directly via thermodynamic integration of Eq.~(\ref{eq:mu_d}) with vacuum boundary condition $\mathcal{J}_d(0)=0$, requiring no ad hoc shape parameters: it reduces to the canonical quadratic kinetic term $\mathcal{J}_d(z) \to z^2$ in the Newtonian regime ($z \gg 1$) while approaching $\mathcal{J}_d(z) \to \frac{d}{d+1}z^2$ in the deep-saturation limit ($z \ll 1$).
 
 
 \section{Tangherlini Black Hole Thermodynamics}
@@ -60,7 +61,7 @@ with half-saturation ($\tilde{\eta}=0.5$) occurring at $\tilde{z}=1$. To test Eq
 \end{figure*}
 
 \section{Discussion and Conclusion}
-We have established a statistical-mechanical foundation for Bounded Scalar Computational Complexity Gravity (CCG 2.0). By counting orthogonal spatial vacuum modes ($d$) and spacetime matter-excited modes ($d+1$) in a holographic grand partition function $\mathcal{Z}_d(z) = d + (d+1)z$, the bounded transition function $\mu_d(z)$ emerges without ad hoc shape tuning. This framework preserves Tangherlini black hole thermodynamics in $D \ge 4$ while predicting that all dimensional gravity curves collapse onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$. Confirming that both Gaia DR4 wide binaries and SPARC rotation curves fall on this master curve completes the theoretical-to-empirical bridge of the CCG 2.0 tetralogy. Future work will derive the microscopic quantum-circuit Hamiltonian underlying $\mathcal{Z}_d(z)$.
+We have formulated a statistical-mechanical foundation for Bounded Scalar Computational Complexity Gravity (CCG 2.0) based on an effective two-sector holographic ansatz grounded in quantum circuit complexity bounds. By partitioning holographic cell updates into spatial vacuum channels ($d$) and spacetime matter-excited channels ($d+1$) under a hard-core exclusion constraint, the grand partition function $\mathcal{Z}d(z) = d + (d+1)z$ yields the bounded transition function $\mu_d(z)$ and uniquely determines the coarse-grained spatial-gradient action $\mathcal{F}{\mathrm{grad}}(y)$ via thermodynamic integration without ad hoc shape tuning. This framework preserves Tangherlini black hole thermodynamics in $D \ge 4$ while predicting that all dimensional gravity curves collapse onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$. Confirming that both Gaia DR4 wide binaries and SPARC rotation curves fall on this master curve completes the theoretical-to-empirical bridge of the CCG 2.0 series. Future work will address the microscopic quantum-circuit Hamiltonian underlying $\mathcal{Z}_d(z)$ and the unified statistical origin of the temporal dust sector.
 
 
 \begin{acknowledgments}

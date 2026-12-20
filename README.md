@@ -3,17 +3,19 @@
 [![License: MIT](https://shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
-This repository contains the manuscript (`paper4.tex`, `paper4.pdf`) and reproducible Python verification pipeline (`make_paper4_fig1.py`) for **Paper IV** of the **Computational Complexity Gravity (CCG 2.0)** tetralogy.
+This repository contains the manuscript (paper4.tex, paper4.pdf) and reproducible Python verification pipeline (make_paper4_fig1.py) for Paper IV (v1.1.0) of the Bounded Scalar Computational Complexity Gravity (CCG 2.0) pentalogy.
+Building upon the relativistic scalar-khronon effective field theory established in Paper III, this work formulates the parameter-free bounded transition function $\mu_d(z)$ from an effective two-sector holographic statistical ansatz grounded in Lloyd's computational bound in $D = d + 1$ spacetime dimensions:
 
-Building upon the relativistic scalar-khronon effective field theory established in Paper III, this work derives the parameter-free bounded transition function $\mu_d(z)$ from a holographic grand partition function in $D = d + 1$ spacetime dimensions:
 
 $$\mathcal{Z}_d(z) = d + (d+1)z \implies \mu_d(z) = \frac{d + (d+1)z}{(d+1)(1+z)}, \qquad \Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}.$$
 
 ![Universal Data Collapse](paper4_universal_collapse.png)
 ## Key Results
-* **Statistical-Mechanical Derivation:** Counting $d$ spatial vacuum modes ($w_{\mathrm{vac}}=1$) and $d+1$ spacetime matter-excited modes ($w_{\mathrm{mat}}=z$) yields $\Gamma_{\mathrm{th}} = 4/3$ for $d=3$ without ad hoc tuning.
+
+* **Effective Holographic Ansatz & Thermodynamic Action:** Partitioning cell updates into $d$ spatial vacuum channels and $d+1$ spacetime matter-excited channels under a hard-core exclusion constraint (grounded in Lloyd's bound) yields $\Gamma_{\mathrm{th}} = 4/3$ for $d=3$, while thermodynamic integration uniquely determines the spatial-gradient kinetic functional $\mathcal{J}_d(z)$ without ad hoc shape parameters.
 * **Tangherlini Black Hole Consistency:** Preserves Bekenstein–Hawking area entropy $S_{\mathrm{BH}} = A_{d-1}/(4G_N^{(D)}\hbar)$ across all $d \ge 3$ ($z_H \sim 10^{22}$ for $M \sim M_\odot$).
-* **Universal Data Collapse:** Both sub-parsec **Gaia DR4 ultra-wide binaries** ($\tilde{\eta}_{\mathrm{obs}} = 0.824 \pm 0.140$ at $\tilde{z} \approx 0.214$) and **175 SPARC galaxies** ($N=3,389$ points) collapse onto the single master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$.
+* **Universal Data Collapse:** Both sub-parsec Gaia DR4 ultra-wide binaries ($\tilde{\eta}_{\mathrm{obs}} = 0.824 \pm 0.140$ at $\tilde{z} \approx 0.214$) and halo-subtracted 175 SPARC galaxies ($N=3,389$ points) collapse onto the single master curve $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$.
+
 
 ## Reproducibility
 Run the verification script to regenerate Figure 1 (`paper4_universal_collapse.png`) directly from the official SPARC dataset:
@@ -35,8 +37,8 @@ python make_paper4_fig1.py
 | :--- | :--- | :--- | :--- |
 | **Paper I** | Sub-parsec Gaia DR4 Wide Binaries | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) | `10.5281/zenodo.25240680` |
 | **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
-| **Paper III** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
-| **Paper IV** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25332629`|
+| **Paper III(v1.1.0)** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
+| **Paper IV (v1.1.0)** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25332629`|
 | **Paper V (v1.1.0)** | Full-Sky CMB Boltzmann Verification | [`ccg2-cmb-boltzmann-paper5`](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) | `10.5281/zenodo.25412851` |
 
 ## Citation
