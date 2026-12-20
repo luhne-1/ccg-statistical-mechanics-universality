@@ -37,9 +37,9 @@ python make_paper4_fig1.py
 | :--- | :--- | :--- | :--- |
 | **Paper I** | Sub-parsec Gaia DR4 Wide Binaries | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) | `10.5281/zenodo.25240680` |
 | **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
-| **Paper III(v1.1.0)** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
-| **Paper IV (v1.1.0)** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25332629`|
-| **Paper V (v1.1.0)** | Full-Sky CMB Boltzmann Verification | [`ccg2-cmb-boltzmann-paper5`](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) | `10.5281/zenodo.25412851` |
+| **Paper III(v1.1.0)** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25446297` |
+| **Paper IV (v1.1.0)** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25451469`|
+| **Paper V (v1.1.0)** | Full-Sky CMB Boltzmann Verification | [`ccg2-cmb-boltzmann-paper5`](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) | `10.5281/zenodo.25436594` |
 
 ## Citation
 ```bibtex
@@ -48,8 +48,8 @@ python make_paper4_fig1.py
   title        = {{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25332629},
-  url          = {https://doi.org/10.5281/zenodo.25332629}
+  doi          = {10.5281/zenodo.25451469},
+  url          = {https://doi.org/10.5281/zenodo.25451469}
 }
 
 ```
