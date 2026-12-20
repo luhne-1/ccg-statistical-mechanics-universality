@@ -29,7 +29,7 @@ python make_paper4_fig1.py
 * `paper4_universal_collapse.png` — High-resolution (300 dpi) two-panel Figure 1.
 * `ccg_data/sparc_table2_tsv.txt` — Official SPARC mass models (Lelli et al. 2016).
 
-## CCG 2.0 Tetralogy Series
+## CCG 2.0 Pentalogy Series
 
 | Paper | Scale / Focus | Repository | Zenodo DOI |
 | :--- | :--- | :--- | :--- |
@@ -37,6 +37,7 @@ python make_paper4_fig1.py
 | **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
 | **Paper III** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25293044` |
 | **Paper IV** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25332629`|
+| **Paper V (v1.1.0)** | Full-Sky CMB Boltzmann Verification | [`ccg2-cmb-boltzmann-paper5`](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) | `10.5281/zenodo.25412851` |
 
 ## Citation
 ```bibtex
