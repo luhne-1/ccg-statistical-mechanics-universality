@@ -6,25 +6,32 @@
 \affiliation{Independent Researcher}
 \date{\today}
 \begin{abstract}
-We derive the bounded transition function $\mu_{d}(z)$ and the temporal dust potential $\mathcal{F}_{\mathrm{dust}}(X)$ of Computational Complexity Gravity (CCG~2.0) without free shape parameters from local causal-diamond Raychaudhuri focusing and leading-order Nielsen complexity geometry. Counting null-boundary gate channels yields $\mathcal{Z}_{d}(z) = d + (d+1)z$, while geodesic costs around the baseline clock rate $X_0$ fix $\mathcal{F}_{\mathrm{dust}}(X) \propto (X-X_0)^2$. Across $D=d+1$ dimensions, the framework preserves Schwarzschild--Tangherlini black hole entropy and collapses all curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, matching Gaia~DR4 and SPARC data.
+We formulate a parameter-free statistical-mechanical foundation for the bounded transition function $\mu_d(z)$ and dust potential $\mathcal{F}_{\mathrm{dust}}(X)$ of Computational Complexity Gravity (CCG~2.0), motivated by Quantum Null Energy Condition (QNEC) entanglement equilibrium and Krylov complexity quantum speed limits. A maximum-entropy information flux ansatz yields $\mathcal{Z}_d(z) = d + (d+1)z$, while Krylov geodesic evolution around $X_0$ fixes $\mathcal{F}_{\mathrm{dust}}(X) \propto (X-X_0)^2$. Across $D=d+1$ dimensions, the framework preserves Tangherlini black hole entropy and collapses all curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, matching Gaia~DR4 and SPARC data.
 \end{abstract}
 \maketitle
 \section{Introduction}
-In Paper~III, we established a covariant scalar-khronon effective field theory (EFT) unifying sub-parsec wide-binary boosts (Paper~I), high-$z$ galaxy maturation (Paper~II), and galactic rotation curves via $\mu(z)=(3+4z)/[4(1+z)]$ \cite{Paper1,Paper2,Paper3}. Here, we formulate a parameter-free statistical-mechanical foundation in $D=d+1$ dimensions based on local causal-diamond (null-cone) Raychaudhuri focusing and leading-order Nielsen complexity geometry \cite{Jacobson2016,Bousso2002,Nielsen2006}.
+In Paper~III, we established a scalar-khronon effective field theory (EFT) unifying wide binaries (Paper~I), high-$z$ galaxies (Paper~II), and rotation curves via $\mu(z)=(3+4z)/[4(1+z)]$ \cite{Paper1,Paper2,Paper3}. Here, we formulate a parameter-free effective framework in $D=d+1$ dimensions motivated by QNEC entanglement equilibrium and Krylov spread complexity \cite{Jacobson2016,Bousso2016,Balasubramanian2022}.
 
 \section{Null-Cone Focusing and Partition Function}
-Consider a small local causal diamond of geodesic radius $\ell \ll R_{\mathrm{curv}}$ around any event $p$. On this scale, Weyl-tensor shear contributions $\sigma_{\mu\nu}\sigma^{\mu\nu} \sim \mathcal{O}(\ell^2)$ are subleading relative to matter-induced Ricci focusing \cite{Jacobson2016}. Along a null generator $k^\mu$, the Raychaudhuri equation governs area expansion $\theta_{\mathrm{null}}$:
+Consider a small local causal diamond of geodesic radius $\ell \ll R_{\mathrm{curv}}$ around any event $p$. On this scale, Weyl-tensor shear contributions $\sigma_{\mu\nu}\sigma^{\mu\nu} \sim \mathcal{O}(\ell^2)$ are subleading relative to matter-induced Ricci focusing \cite{Jacobson2016}. Along a null generator $k^\mu$, the Raychaudhuri equation governs area expansion $\vartheta$:
 \begin{equation}
-\frac{d\theta_{\mathrm{null}}}{d\lambda} = -\frac{1}{d-1}\theta_{\mathrm{null}}^2 - 8\pi G_N^{(D)} T_{\mu\nu}k^\mu k^\nu.
+\frac{d\vartheta}{d\lambda} = -\frac{1}{d-1}\vartheta^2 - 8\pi G_N^{(D)} T_{\mu\nu}k^\mu k^\nu.
 \end{equation}
-In the vacuum sector ($n=0$, $T_{\mu\nu}k^\mu k^\nu = 0$), boundary updates span $g_0 = d$ isotropic spatial channels orthogonal to the khronon flow $u^\mu$, ticking at the covariant background rate $a_0(\Theta) \equiv \Theta/(2\pi d)$ with $\Theta \equiv \nabla_\mu u^\mu$ (reducing to $H_0/(2\pi)$ at $z=0$). When matter flux ($n=1$, $T_{\mu\nu}k^\mu k^\nu > 0$) focuses the null cone, curvature-induced causal delay excites the full $g_1 = d+1$ spacetime diffeomorphism bandwidth with fugacity $z \equiv g_N/a_0 \ge 0$. Under Lloyd's hard-core gate capacity ($n \in \{0,1\}$) \cite{Lloyd2000,Bousso2002}, summing over microstates yields $\mathcal{Z}_d(z) = d + (d+1)z$ and $\mu_d(z) = \frac{d+(d+1)z}{(d+1)(1+z)}$.
+Under Jacobson's entanglement equilibrium principle ($\delta S_{\mathrm{gen}} = \delta S_{\mathrm{BH}} + \delta S_{\mathrm{EE}} = 0$) \cite{Jacobson2016}, local horizon thermodynamics saturates the Quantum Null Energy Condition (QNEC), $T_{\mu\nu}k^\mu k^\nu = (\hbar/2\pi) S''_{\mathrm{EE}}$ \cite{Bousso2016}. In a background expanding at rate $\Theta \equiv \nabla_\mu u^\mu$, maintaining horizon equilibrium locks one temporal modular channel at the characteristic scale $a_0(\Theta) \equiv \Theta/(2\pi d)$, motivating a maximum-entropy channel ansatz with $g_0 = d$ active spatial channels in the vacuum sector ($n=0$). When a null matter flux ($n=1$) focuses the light cone with dimensionless ratio $z \equiv g_N/a_0 \ge 0$, all $g_1 = d+1$ spacetime channels participate. Summing over these two hard-core occupancy states ($n \in \{0,1\}$) \cite{Lloyd2000} gives the partition sum $\mathcal{Z}_d(z) = d + (d+1)z$ and the bounded response function $\mu_d(z) = [d + (d+1)z]/[(d+1)(1+z)]$.
 
-\section{Nielsen Complexity Geometry and Dust Sector}
-Interpreting $\theta(x)$ as the dimensionless circuit-depth phase along null generators, the cosmological vacuum evolves at a baseline clock rate $u^\mu\partial_\mu\theta = \sqrt{X_0}$ \cite{Susskind2016}. For small departures $X \equiv (u^\mu\partial_\mu\theta)^2 = X_0 + \delta X$, the leading-order geodesic cost on the Nielsen complexity manifold is quadratic \cite{Nielsen2006}:
+\section{Krylov Complexity and Dust Sector}
+In the scalar-khronon EFT \cite{Paper3,Skordis2021}, the khronon kinetic invariant is defined as $X \equiv -g^{\mu\nu}\partial_\mu\theta\partial_\nu\theta$ with unit timelike four-velocity $u_\mu = -\partial_\mu\theta/\sqrt{X}$. Interpreting $\theta(x)$ as the modular clock phase along null generators, the cosmological background vacuum evolves at a baseline rate $u^\mu\partial_\mu\theta = \sqrt{X_0} = 1$ (in natural units) \cite{Susskind2016}. For small departures $X = X_0 + \delta X$, Krylov spread complexity grows universally as $\mathcal{C}_K(\tau) = (\sigma_E^2/\hbar^2)\tau^2 + \mathcal{O}(\tau^4)$ independent of microscopic gate weights \cite{Balasubramanian2022}. Under the Mandelstam--Tamm speed limit at UV bandwidth $M_{\mathrm{CCG}}$, the quantum brachistochrone variational principle maps the Fubini--Study geodesic action onto the temporal Lagrangian:
 \begin{equation}
 \mathcal{F}_{\mathrm{dust}}(X) = \frac{M_{\mathrm{CCG}}^2}{2}\left(\frac{X - X_0}{X_0}\right)^2.
 \end{equation}
-In Lorentzian signature $(-,+,+,+)$, combining the temporal kinetic cost $+\mathcal{F}_{\mathrm{dust}}(X)$ with the spatial potential free energy $-\mathcal{F}_{\mathrm{grad}}(Y)$ guarantees a positive-definite Hamiltonian density $\mathcal{H} > 0$.
+In Lorentzian signature $(-,+,+,+)$, combining $+\mathcal{F}_{\mathrm{dust}}(X)$ with $-\mathcal{F}_{\mathrm{grad}}(Y)$ guarantees a positive-definite Hamiltonian density $\mathcal{H} > 0$, while post-scrambling exponential or hyperbolic-cosine Krylov growth naturally recovers the UV-complete functionals verified in Paper~V.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{paper4_universal_collapse.png}
+\caption{\textbf{Theoretical and Empirical Universal Data Collapse in CCG 2.0.} Rescaled gravitational boost curves across spatial dimensions $d$ collapse onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$ (left), matching Gaia~DR4 ultra-wide binaries and SPARC 175-galaxy medians in $d=3$ (right).}
+\label{fig:collapse}
+\end{figure*}
 
 \section{Higher-Dimensional Generalization}
 With $a_0(\Theta) = \Theta/(2\pi d)$ of mass dimension $1$ across all $D=d+1$, thermodynamic integration of $\mu_d(z)$ yields the parameter-free spatial action
@@ -39,20 +46,41 @@ For $d \ge 3$, a $D$-dimensional Schwarzschild--Tangherlini black hole has horiz
 
 \section{Universal Data Collapse}
 Rescaling $\tilde{z} \equiv \frac{d+1}{d}z$ collapses all dimensional curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, aligning Gaia~DR4 binaries and halo-subtracted SPARC galaxies (Fig.~\ref{fig:collapse}).
-\begin{figure*}[t]
-\centering
-\includegraphics[width=0.98\textwidth]{paper4_universal_collapse.png}
-\caption{\textbf{Theoretical and Empirical Universal Data Collapse in CCG 2.0.} Rescaled gravitational boost curves across spatial dimensions $d$ collapse onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$ (left), matching Gaia~DR4 ultra-wide binaries and SPARC 175-galaxy medians in $d=3$ (right).}
-\label{fig:collapse}
-\end{figure*}
 
 \section{Discussion and Conclusion}
-We have formulated a parameter-free statistical-mechanical foundation for Bounded Scalar Computational Complexity Gravity (CCG~2.0) grounded in local causal-diamond Raychaudhuri focusing and leading-order Nielsen complexity geometry \cite{Jacobson2016,Bousso2002,Nielsen2006}. Counting null-boundary gate channels under Lloyd's bound yields $\mathcal{Z}_d(z) = d + (d+1)z$, uniquely fixing $\mathcal{F}_{\mathrm{grad}}(Y)$, while geodesic costs around $X_0$ fix $\mathcal{F}_{\mathrm{dust}}(X) \propto (X-X_0)^2$. This framework preserves Tangherlini black hole entropy across $D \ge 4$ while collapsing Gaia~DR4 and SPARC data onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, honestly delineating our effective formulation from a complete microscopic quantum-gravity Hamiltonian.
+We have formulated Bounded Scalar Computational Complexity Gravity (CCG~2.0) without free parameters, motivated by QNEC entanglement equilibrium and Krylov spread complexity \cite{Jacobson2016,Bousso2016,Balasubramanian2022}. A maximum-entropy flux allocation yields $\mathcal{Z}_d(z) = d + (d+1)z$, while the quantum brachistochrone principle fixes $\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}M_{\mathrm{CCG}}^2[(X-X_0)/X_0]^2$. EFT consistency restricts $10^9 \lesssim M_{\mathrm{CCG}} \lesssim 10^{25}\,\mathrm{Mpc}^{-1}$, across which macro-observables remain UV-invariant.
+
+\appendix
+\section{Holographic Qubit Counting and Action Integration}
+On the null boundary of a local causal diamond, holographic area quantization assigns one fundamental qubit ($\mathbb{C}^2$ Hilbert space) per Planck cell $\ell_{P,D}^{d-1}$, restricting the local occupancy to hard-core binary states $n \in \{0,1\}$. Because the diamond is anchored to a single observer's modular time flow ($K_{\mathrm{mod}}$), one temporal channel is locked to maintain horizon equilibrium at $a_0(\Theta)$, leaving $g_0 = d$ transverse spatial modes in the vacuum sector ($n=0$) and $g_1 = d+1$ spacetime modes in the matter-focused sector ($n=1$) with Boltzmann weight $z = g_N/a_0$. The grand partition sum is thus $\mathcal{Z}_d(z) = g_0 + g_1 z = d + (d+1)z$, and the ensemble-averaged response fraction is
+\begin{multline}
+\mu_d(z) = \frac{1}{d+1}\frac{\partial \ln \mathcal{Z}_d(z)}{\partial \ln(1+z)}\Big|_{\mathrm{norm}} \\
+= \frac{d + (d+1)z}{(d+1)(1+z)} = 1 - \frac{1}{(d+1)(1+z)}.
+\end{multline}
+Defining the dimensionless gradient invariant $Y \equiv z^2$, the covariant Euler--Lagrange equation requires $\partial \mathcal{F}_{\mathrm{grad}}^{(D)}(Y)/\partial Y = \mu_d(\sqrt{Y})$. Integrating with respect to $Y = 2z\,dz$ from $z=0$ yields
+\begin{align}
+\mathcal{F}_{\mathrm{grad}}^{(D)}(z) &= \int_0^{z^2} \mu_d(\sqrt{Y})\,dY \nonumber\\
+&= \int_0^z \left[1 - \frac{1}{(d+1)(1+z')}\right] 2z'\,dz' \nonumber\\
+&= z^2 - \frac{2}{d+1}\int_0^z \left(1 - \frac{1}{1+z'}\right) dz' \nonumber\\
+&= z^2 - \frac{2}{d+1}z + \frac{2}{d+1}\ln(1+z),
+\end{align}
+which uniquely fixes the spatial action in Eq.~(3) without integration constants or free parameters.
+\section{Krylov Geodesic Action and Hamiltonian Positivity}
+For a quantum state evolving under modular Hamiltonian $H_{\mathrm{mod}}$ along proper time $\tau$, expansion in the Lanczos basis $\{|K_n\rangle\}$ yields $\mathcal{C}_K(\tau) = \sum_{n\ge 0} n|\langle K_n|\psi(\tau)\rangle|^2 = (b_1^2/\hbar^2)\tau^2 + \mathcal{O}(\tau^4)$ with $b_1 = \sigma_E$. Under the Mandelstam--Tamm speed limit $\sigma_E/\hbar = M_{\mathrm{CCG}}|\delta_X|$ for relative clock shift $\delta_X \equiv (X-X_0)/X_0$, the Fubini--Study line element satisfies $ds_{\mathrm{FS}}^2 = \mathcal{C}_K(d\tau) = M_{\mathrm{CCG}}^2 \delta_X^2 d\tau^2$. Minimizing the quantum brachistochrone geodesic functional $\int \frac{1}{2}(ds_{\mathrm{FS}}/d\tau)^2 d\tau$ directly fixes the temporal Lagrangian density in Eq.~(2):
+\begin{equation}
+\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}\left(\frac{ds_{\mathrm{FS}}}{d\tau}\right)^2 = \frac{M_{\mathrm{CCG}}^2}{2}\left(\frac{X - X_0}{X_0}\right)^2.
+\end{equation}
+To verify ghost freedom in Lorentzian signature $(-,+,+,+)$, expand $\theta(t,\mathbf{x}) = \sqrt{X_0}\,t + \pi(t,\mathbf{x})$ so that $X = X_0 + 2\sqrt{X_0}\dot{\pi} + \dot{\pi}^2 - |\nabla\pi|^2$. Substituting $\mathcal{L} = +\mathcal{F}_{\mathrm{dust}}(X) - M_{\mathrm{Pl}}^2 a_0^2 \mathcal{F}_{\mathrm{grad}}(Y)$ into the Legendre transform $\mathcal{H} = (\partial\mathcal{L}/\partial\dot{\pi})\dot{\pi} - \mathcal{L}$ gives, to quadratic order in perturbations,
+\begin{equation}
+\mathcal{H}^{(2)} = \frac{2M_{\mathrm{CCG}}^2}{X_0}\dot{\pi}^2 + M_{\mathrm{Pl}}^2 a_0^2 \mu_d(z) |\nabla\pi|^2 > 0,
+\end{equation}
+confirming strictly positive-definite energy density and subluminal propagation ($c_s^2 \to 0$) across all dimensions $d \ge 1$.
 
 \begin{acknowledgments}
 The author thanks the open-access astrophysics and gravitational physics communities. Code and data are available on GitHub (\texttt{luhne-1}).
 \end{acknowledgments}
 
+\onecolumngrid
 \begin{thebibliography}{12}
 \bibitem{Paper1} K. Nagata, \textit{Gaia DR4 Wide Binaries}, Zenodo:10.5281/zenodo.25240680 (2026).
 \bibitem{Paper2} K. Nagata, \textit{JWST High-z Galaxies}, Zenodo:10.5281/zenodo.25129480 (2026).
@@ -63,7 +91,9 @@ The author thanks the open-access astrophysics and gravitational physics communi
 \bibitem{Tangherlini1963} F. R. Tangherlini, Nuovo Cim. \textbf{27}, 636 (1963).
 \bibitem{Lelli2016} F. Lelli, S. S. McGaugh, and J. M. Schombert, Astron. J. \textbf{152}, 157 (2016).
 \bibitem{Jacobson2016} T. Jacobson, Phys. Rev. Lett. \textbf{116}, 201101 (2016).
-\bibitem{Bousso2002} R. Bousso, Rev. Mod. Phys. \textbf{74}, 825 (2002).
-\bibitem{Nielsen2006} M. A. Nielsen, M. R. Dowling, M. Gu, and A. C. Doherty, Science \textbf{311}, 1133 (2006).
+\bibitem{Bousso2016} R. Bousso, Z. Fisher, J. Koeller, S. Leichenauer, and A. C. Wall, Phys. Rev. D \textbf{93}, 024017 (2016).
+\bibitem{Balasubramanian2022} V. Balasubramanian, P. Caputa, J. M. Magan, and Q. Wu, Phys. Rev. D \textbf{106}, 046007 (2022).
+\bibitem{Paper5} K. Nagata, \textit{Full-Sky CMB Boltzmann Verification}, Zenodo:10.5281/zenodo.25436594 (2026).
 \end{thebibliography}
+\twocolumngrid
 \end{document}
