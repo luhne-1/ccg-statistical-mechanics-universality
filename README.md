@@ -52,8 +52,8 @@ python make_paper4_fig1.py
   title        = {{Statistical-Mechanical Origin and Universal Data Collapse of Bounded Gravity}},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25451469},
-  url          = {https://doi.org/10.5281/zenodo.25451469}
+  doi          = {10.5281/zenodo.25523350},
+  url          = {https://doi.org/10.5281/zenodo.25523350}
 }
 ```
 
