@@ -42,7 +42,7 @@ python make_paper4_fig1.py
 | **Paper I** | Sub-parsec Gaia DR4 Wide Binaries | [gaia-dr4-wide-binaries-ccg](https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg) | `10.5281/zenodo.25240680` |
 | **Paper II** | High-$z$ JWST Galaxy Maturation | [ccg-jwst-early-universe](https://github.com/luhne-1/ccg-jwst-early-universe) | `10.5281/zenodo.25129480` |
 | **Paper III (v1.2.0)** | Unified Scalar-Khronon EFT & SPARC | [ccg-unified-sparc-halos](https://github.com/luhne-1/ccg-unified-sparc-halos) | `10.5281/zenodo.25446297` |
-| **Paper IV (v1.3.0)** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25451469` |
+| **Paper IV (v1.3.0)** | Statistical Mechanics & Data Collapse | **This Repository** | `10.5281/zenodo.25523350` |
 | **Paper V (v1.1.0)** | Full-Sky CMB Boltzmann Verification | [ccg2-cmb-boltzmann-paper5](https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5) | `10.5281/zenodo.25436594` |
 
 ## Citation
