@@ -6,7 +6,7 @@
 \affiliation{Independent Researcher}
 \date{\today}
 \begin{abstract}
-We formulate a parameter-free statistical-mechanical foundation for the bounded transition function $\mu_d(z)$ and dust potential $\mathcal{F}_{\mathrm{dust}}(X)$ of Computational Complexity Gravity (CCG~2.0), motivated by Quantum Null Energy Condition (QNEC) entanglement equilibrium and Krylov complexity quantum speed limits. A maximum-entropy information flux ansatz yields $\mathcal{Z}_d(z) = d + (d+1)z$, while Krylov geodesic evolution around $X_0$ fixes $\mathcal{F}_{\mathrm{dust}}(X) \propto (X-X_0)^2$. Across $D=d+1$ dimensions, the framework preserves Tangherlini black hole entropy and collapses all curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, matching Gaia~DR4 and SPARC data.
+We formulate a parameter-free foundation for the bounded transition function $\mu_d(z)$ and dust potential $\mathcal{F}_{\mathrm{dust}}(X)$ of Computational Complexity Gravity (CCG~2.0), grounded in Arnowitt--Deser--Misner (ADM) boundary edge-mode counting, Quantum Null Energy Condition (QNEC) entanglement equilibrium, and Krylov spread complexity. Symmetry counting across bulk spatial ($g_{\mathrm{bulk}} = d$) and null horizon ($g_{\mathrm{hor}} = d+1$) channels combined with minimal $[1/1]$ rational uniqueness fixes $\mu_d(z) = [d+(d+1)z]/[(d+1)(1+z)]$, while Krylov geodesic evolution around $X_0$ fixes $\mathcal{F}_{\mathrm{dust}}(X) \propto (X-X_0)^2$. Across $D=d+1$ dimensions, the framework preserves Tangherlini black hole entropy and collapses all curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, matching \textit{Gaia} DR4 and SPARC data.
 \end{abstract}
 \maketitle
 \section{Introduction}
@@ -17,7 +17,7 @@ Consider a small local causal diamond of geodesic radius $\ell \ll R_{\mathrm{cu
 \begin{equation}
 \frac{d\vartheta}{d\lambda} = -\frac{1}{d-1}\vartheta^2 - 8\pi G_N^{(D)} T_{\mu\nu}k^\mu k^\nu.
 \end{equation}
-Under Jacobson's entanglement equilibrium principle ($\delta S_{\mathrm{gen}} = \delta S_{\mathrm{BH}} + \delta S_{\mathrm{EE}} = 0$) \cite{Jacobson2016}, local horizon thermodynamics saturates the Quantum Null Energy Condition (QNEC), $T_{\mu\nu}k^\mu k^\nu = (\hbar/2\pi) S''_{\mathrm{EE}}$ \cite{Bousso2016}. In a background expanding at rate $\Theta \equiv \nabla_\mu u^\mu$, maintaining horizon equilibrium locks one temporal modular channel at the characteristic scale $a_0(\Theta) \equiv \Theta/(2\pi d)$, motivating a maximum-entropy channel ansatz with $g_0 = d$ active spatial channels in the vacuum sector ($n=0$). When a null matter flux ($n=1$) focuses the light cone with dimensionless ratio $z \equiv g_N/a_0 \ge 0$, all $g_1 = d+1$ spacetime channels participate. Summing over these two hard-core occupancy states ($n \in \{0,1\}$) \cite{Lloyd2000} gives the partition sum $\mathcal{Z}_d(z) = d + (d+1)z$ and the bounded response function $\mu_d(z) = [d + (d+1)z]/[(d+1)(1+z)]$.
+Under Jacobson's entanglement equilibrium principle ($\delta S_{\mathrm{gen}} = \delta S_{\mathrm{BH}} + \delta S_{\mathrm{EE}} = 0$) \cite{Jacobson2016}, local horizon thermodynamics saturates the Quantum Null Energy Condition (QNEC), $T_{\mu\nu}k^\mu k^\nu = (\hbar/2\pi)S''_{\mathrm{EE}}$ \cite{Bousso2016}. In a background expanding at rate $\Theta \equiv \nabla_\mu u^\mu$, maintaining horizon equilibrium locks the characteristic threshold $a_0(\Theta) \equiv \Theta/(2\pi d)$. As derived in Appendix~\ref{app:edge_mode_derivation}, canonical ADM constraints restrict static bulk coupling at $z \equiv g_N/a_0 \gg 1$ to $g_{\mathrm{bulk}} = d$ spatial channels, whereas breaking normal diffeomorphism invariance across the null horizon at $z \ll 1$ activates one boundary edge mode ($g_{\mathrm{hor}} = d+1$), locking $\mu_d(0) = d/(d+1)$. Minimal $[1/1]$ rational uniqueness between these asymptotic limits yields the parameter-free response function $\mu_d(z) = [d+(d+1)z]/[(d+1)(1+z)]$.
 
 \section{Krylov Complexity and Dust Sector}
 In the scalar-khronon EFT \cite{Paper3,Skordis2021}, the khronon kinetic invariant is defined as $X \equiv -g^{\mu\nu}\partial_\mu\theta\partial_\nu\theta$ with unit timelike four-velocity $u_\mu = -\partial_\mu\theta/\sqrt{X}$. Interpreting $\theta(x)$ as the modular clock phase along null generators, the cosmological background vacuum evolves at a baseline rate $u^\mu\partial_\mu\theta = \sqrt{X_0} = 1$ (in natural units) \cite{Susskind2016}. For small departures $X = X_0 + \delta X$, Krylov spread complexity grows universally as $\mathcal{C}_K(\tau) = (\sigma_E^2/\hbar^2)\tau^2 + \mathcal{O}(\tau^4)$ independent of microscopic gate weights \cite{Balasubramanian2022}. Under the Mandelstam--Tamm speed limit at UV bandwidth $M_{\mathrm{CCG}}$, the quantum brachistochrone variational principle maps the Fubini--Study geodesic action onto the temporal Lagrangian:
@@ -48,15 +48,52 @@ For $d \ge 3$, a $D$-dimensional Schwarzschild--Tangherlini black hole has horiz
 Rescaling $\tilde{z} \equiv \frac{d+1}{d}z$ collapses all dimensional curves onto $\tilde{\eta}(\tilde{z}) = (1+\tilde{z})^{-1}$, aligning Gaia~DR4 binaries and halo-subtracted SPARC galaxies (Fig.~\ref{fig:collapse}).
 
 \section{Discussion and Conclusion}
-We have formulated Bounded Scalar Computational Complexity Gravity (CCG~2.0) without free parameters, motivated by QNEC entanglement equilibrium and Krylov spread complexity \cite{Jacobson2016,Bousso2016,Balasubramanian2022}. A maximum-entropy flux allocation yields $\mathcal{Z}_d(z) = d + (d+1)z$, while the quantum brachistochrone principle fixes $\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}M_{\mathrm{CCG}}^2[(X-X_0)/X_0]^2$. EFT consistency restricts $10^9 \lesssim M_{\mathrm{CCG}} \lesssim 10^{25}\,\mathrm{Mpc}^{-1}$, across which macro-observables remain UV-invariant.
+We have formulated Bounded Scalar Computational Complexity Gravity (CCG~2.0) without free parameters, motivated by QNEC entanglement equilibrium and Krylov spread complexity \cite{Jacobson2016,Bousso2016,Balasubramanian2022}. Boundary edge-mode counting on local causal diamonds ($g_{\mathrm{bulk}} = d$, $g_{\mathrm{hor}} = d+1$) combined with minimal $[1/1]$ rational uniqueness fixes $\mu_d(z) = \frac{d+(d+1)z}{(d+1)(1+z)}$ and $\Gamma_{\mathrm{th}}(d) = (d+1)/d$, while the quantum brachistochrone principle fixes $\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}M_{\mathrm{CCG}}^2[(X-X_0)/X_0]^2$. EFT consistency restricts $10^9 \lesssim M_{\mathrm{CCG}} \lesssim 10^{25}\,\mathrm{Mpc}^{-1}$, across which macro-observables remain UV-invariant.
 
 \appendix
-\section{Holographic Qubit Counting and Action Integration}
-On the null boundary of a local causal diamond, holographic area quantization assigns one fundamental qubit ($\mathbb{C}^2$ Hilbert space) per Planck cell $\ell_{P,D}^{d-1}$, restricting the local occupancy to hard-core binary states $n \in \{0,1\}$. Because the diamond is anchored to a single observer's modular time flow ($K_{\mathrm{mod}}$), one temporal channel is locked to maintain horizon equilibrium at $a_0(\Theta)$, leaving $g_0 = d$ transverse spatial modes in the vacuum sector ($n=0$) and $g_1 = d+1$ spacetime modes in the matter-focused sector ($n=1$) with Boltzmann weight $z = g_N/a_0$. The grand partition sum is thus $\mathcal{Z}_d(z) = g_0 + g_1 z = d + (d+1)z$, and the ensemble-averaged response fraction is
-\begin{multline}
-\mu_d(z) = \frac{1}{d+1}\frac{\partial \ln \mathcal{Z}_d(z)}{\partial \ln(1+z)}\Big|_{\mathrm{norm}} \\
-= \frac{d + (d+1)z}{(d+1)(1+z)} = 1 - \frac{1}{(d+1)(1+z)}.
+\section{Boundary Edge-Mode Counting and Minimal Rational Uniqueness of $\mu_d(z)$}
+\label{app:edge_mode_derivation}
+
+In this appendix, we establish the asymptotic saturation floor $\Gamma_{\mathrm{th}}(d) = (d+1)/d$ and the transition function $\mu_d(z)$ in $D = d+1$ spacetime dimensions without introducing phenomenological shape exponents or ad-hoc thermodynamic weightings. The derivation proceeds strictly in two steps: (i) exact symmetry counting of physical gravitational channels via Arnowitt--Deser--Misner (ADM) constraints and boundary edge modes, and (ii) minimal-degree rational uniqueness.
+
+\subsection{ADM Constraints and Boundary Edge-Mode Counting}
+
+Consider a local causal diamond of spatial radius $\ell \ll R_{\mathrm{curv}}$ in $D = d+1$ dimensions equipped with a unit timelike foliation vector $u^\mu$ ($\nabla_\mu u^\mu = \Theta$). In the canonical ADM formulation, bulk diffeomorphism invariance imposes $D = d+1$ first-class constraints—one Hamiltonian constraint $\mathcal{H} \approx 0$ generating normal time reparametrizations and $d$ momentum constraints $\mathcal{H}_i \approx 0$ generating spatial diffeomorphisms on the constant-time hypersurface $\Sigma_d$.
+
+\begin{enumerate}
+    \item \textbf{High-Acceleration Bulk Regime ($z = g_{\mathrm{bar}}/a_0 \gg 1$):} Deep inside the Newtonian regime where local tidal gradients dominate over the causal horizon scale $a_0(\Theta) = c\Theta/(2\pi d)$, normal time reparametrizations remain pure gauge redundancies fixed by the Hamiltonian constraint. Static gravitational coupling to baryonic stress-energy $T_{\mu\nu}u^\mu u^\nu$ is therefore mediated exclusively by the $d$ independent spatial coordinate channels of $\Sigma_d$, fixing the effective channel multiplicity to
+    \begin{equation}
+        g_{\mathrm{bulk}} = d.
+    \end{equation}
+    Normalization to standard $D$-dimensional Newtonian gravity at $z \to \infty$ requires
+    \begin{equation}
+        \lim_{z \to \infty} \mu_d(z) = 1.
+        \label{eq:bc_high}
+    \end{equation}
+
+    \item \textbf{Low-Acceleration Horizon Regime ($z \ll 1$):} When the local baryonic acceleration falls below the horizon threshold $a_0(\Theta)$, gravitational dynamics on the causal diamond is governed by entanglement equilibrium ($\delta S_{\mathrm{gen}} = 0$) across its null boundary $\partial\Sigma_d$. As established in the covariant phase-space formulation of bounded gravity, introducing a physical null boundary breaks normal diffeomorphism invariance along the boundary generators. Consequently, the single normal time-translation degree of freedom—pure gauge in the bulk—is promoted to a physical boundary edge mode (identified in the effective action with the scalar khronon fluctuation $\theta$). Adding this boundary mode to the $d$ spatial bulk channels yields a total effective multiplicity
+    \begin{equation}
+        g_{\mathrm{hor}} = d + 1.
+    \end{equation}
+    By the Quantum Null Energy Condition (QNEC) saturation balance across all active channels, the effective gravitational stiffness $\mu_d(z) \equiv \Gamma_d(z)^{-1}$ scales inversely with the active channel multiplicity, fixing the zero-acceleration limit uniquely to
+    \begin{multline}
+    \lim_{z \to 0} \mu_d(z) = \frac{g_{\mathrm{bulk}}}{g_{\mathrm{hor}}} = \frac{d}{d+1}, \\
+    \Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}.
+    \label{eq:bc_low}
 \end{multline}
+    For $d = 3$ spatial dimensions, Eq.~(\ref{eq:bc_low}) yields $\mu_3(0) = 3/4$ and $\Gamma_{\mathrm{th}} = 4/3$ with zero tunable parameters.
+\end{enumerate}
+
+\subsection{Minimal $[1/1]$ Rational Uniqueness}
+
+Having fixed both asymptotic boundary conditions—Eqs.~(\ref{eq:bc_high}) and (\ref{eq:bc_low})—from symmetry counting alone, we seek the transition function $\mu_d(z)$ that connects the two regimes without introducing any auxiliary mass scales, arbitrary shape exponents $\alpha$, or additional dynamical fields. By analyticity in the single dimensionless invariant $z = g_{\mathrm{bar}}/a_0(\Theta)$, the unique minimal-degree rational function (the $[1/1]$ Pad\'e approximant) satisfying $\mu_d(0) = d/(d+1)$ and $\mu_d(\infty) = 1$ with unit crossover scale ($z = 1$) is
+\begin{multline}
+    \mu_d(z) = \frac{\frac{d}{d+1} + z}{1 + z} \\
+    = \frac{d + (d+1)z}{(d+1)(1+z)}.
+    \label{eq:mu_unique_pade}
+\end{multline}
+Unlike phenomenological MOND interpolating families that require ad-hoc exponents to fit galactic rotation curves, Eq.~(\ref{eq:mu_unique_pade}) contains zero free parameters: its endpoints are locked by ADM edge-mode counting, and its functional form is uniquely selected by rational minimality.
+
 Defining the dimensionless gradient invariant $Y \equiv z^2$, the covariant Euler--Lagrange equation requires $\partial \mathcal{F}_{\mathrm{grad}}^{(D)}(Y)/\partial Y = \mu_d(\sqrt{Y})$. Integrating with respect to $Y = 2z\,dz$ from $z=0$ yields
 \begin{align}
 \mathcal{F}_{\mathrm{grad}}^{(D)}(z) &= \int_0^{z^2} \mu_d(\sqrt{Y})\,dY \nonumber\\
@@ -67,20 +104,21 @@ Defining the dimensionless gradient invariant $Y \equiv z^2$, the covariant Eule
 which uniquely fixes the spatial action in Eq.~(3) without integration constants or free parameters.
 \section{Krylov Geodesic Action and Hamiltonian Positivity}
 For a quantum state evolving under modular Hamiltonian $H_{\mathrm{mod}}$ along proper time $\tau$, expansion in the Lanczos basis $\{|K_n\rangle\}$ yields $\mathcal{C}_K(\tau) = \sum_{n\ge 0} n|\langle K_n|\psi(\tau)\rangle|^2 = (b_1^2/\hbar^2)\tau^2 + \mathcal{O}(\tau^4)$ with $b_1 = \sigma_E$. Under the Mandelstam--Tamm speed limit $\sigma_E/\hbar = M_{\mathrm{CCG}}|\delta_X|$ for relative clock shift $\delta_X \equiv (X-X_0)/X_0$, the Fubini--Study line element satisfies $ds_{\mathrm{FS}}^2 = \mathcal{C}_K(d\tau) = M_{\mathrm{CCG}}^2 \delta_X^2 d\tau^2$. Minimizing the quantum brachistochrone geodesic functional $\int \frac{1}{2}(ds_{\mathrm{FS}}/d\tau)^2 d\tau$ directly fixes the temporal Lagrangian density in Eq.~(2):
-\begin{equation}
-\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}\left(\frac{ds_{\mathrm{FS}}}{d\tau}\right)^2 = \frac{M_{\mathrm{CCG}}^2}{2}\left(\frac{X - X_0}{X_0}\right)^2.
-\end{equation}
+\begin{multline}
+    \mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}\left(\frac{ds_{\mathrm{FS}}}{d\tau}\right)^2 \\
+    = \frac{M_{\mathrm{CCG}}^2}{2}\left(\frac{X - X_0}{X_0}\right)^2.
+\end{multline}
 To verify ghost freedom in Lorentzian signature $(-,+,+,+)$, expand $\theta(t,\mathbf{x}) = \sqrt{X_0}\,t + \pi(t,\mathbf{x})$ so that $X = X_0 + 2\sqrt{X_0}\dot{\pi} + \dot{\pi}^2 - |\nabla\pi|^2$. Substituting $\mathcal{L} = +\mathcal{F}_{\mathrm{dust}}(X) - M_{\mathrm{Pl}}^2 a_0^2 \mathcal{F}_{\mathrm{grad}}(Y)$ into the Legendre transform $\mathcal{H} = (\partial\mathcal{L}/\partial\dot{\pi})\dot{\pi} - \mathcal{L}$ gives, to quadratic order in perturbations,
-\begin{equation}
-\mathcal{H}^{(2)} = \frac{2M_{\mathrm{CCG}}^2}{X_0}\dot{\pi}^2 + M_{\mathrm{Pl}}^2 a_0^2 \mu_d(z) |\nabla\pi|^2 > 0,
-\end{equation}
+\begin{multline}
+    \mathcal{H}^{(2)} = \frac{2M_{\mathrm{CCG}}^2}{X_0}\dot{\pi}^2 \\
+    + M_{\mathrm{Pl}}^2 a_0^2 \mu_d(z)|\nabla\pi|^2 > 0,
+\end{multline}
 confirming strictly positive-definite energy density and subluminal propagation ($c_s^2 \to 0$) across all dimensions $d \ge 1$.
-
+\onecolumngrid
 \begin{acknowledgments}
 The author thanks the open-access astrophysics and gravitational physics communities. Code and data are available on GitHub (\texttt{luhne-1}).
 \end{acknowledgments}
 
-\onecolumngrid
 \begin{thebibliography}{12}
 \bibitem{Paper1} K. Nagata, \textit{Gaia DR4 Wide Binaries}, Zenodo:10.5281/zenodo.25240680 (2026).
 \bibitem{Paper2} K. Nagata, \textit{JWST High-z Galaxies}, Zenodo:10.5281/zenodo.25129480 (2026).
