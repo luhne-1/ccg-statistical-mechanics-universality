@@ -19,7 +19,7 @@ In **v1.4.0**, we eliminate all phenomenological channel ansätze and ad-hoc the
 2. **Minimal $[1/1]$ Rational Uniqueness:** Without introducing auxiliary mass scales or free shape exponents, the unique minimal-degree rational function ($[1/1]$ Padé approximant) connecting both symmetry-locked endpoints is
    $$\mu_d(z) = \frac{d + (d+1)z}{(d+1)(1+z)}.$$
 
-Combined with the quantum brachistochrone geodesic derivation of the dust potential $\mathcal{F}_{\mathrm{dust}}(X) = \frac{1}{2}M_{\mathrm{CCG}}^2[(X-X_0)/X_0]^2$ from short-time Krylov spread complexity, all $D$-dimensional boost curves collapse onto the parameter-free universal master curve:
+Combined with the quantum brachistochrone geodesic derivation of the dust potential $\mathcal{F}\_{\mathrm{dust}}(X) = \frac{1}{2}M\_{\mathrm{CCG}}^2[(X-X\_0)/X\_0]^2$ from short-time Krylov spread complexity, all $D$-dimensional boost curves collapse onto the parameter-free universal master curve:
 $$\tilde{\eta}(\tilde{z}) = (1 + \tilde{z})^{-1}, \qquad \tilde{z} \equiv \frac{d+1}{d}\frac{g_N}{a_0}.$$
 
 ---
@@ -28,7 +28,7 @@ $$\tilde{\eta}(\tilde{z}) = (1 + \tilde{z})^{-1}, \qquad \tilde{z} \equiv \frac{
 
 * `paper4.tex` / `paper4.pdf` — Complete 4-page REVTeX 4-2 manuscript (v1.4.0) including Appendix A (ADM Boundary Edge-Mode Counting & Minimal $[1/1]$ Rational Uniqueness) and Appendix B (Krylov Geodesic Action & Hamiltonian Positivity).
 * `paper4_universal_collapse.png` — High-resolution two-panel figure showing theoretical dimensional data collapse ($d = 1 \dots 100$) and empirical collapse across *Gaia* DR4 wide binaries ($+6.24\sigma$) and 175 SPARC galaxies ($N = 3,389$ data points).
-* `generate_paper4_collapse.py` — Standalone script reproducing the theoretical and empirical data collapse curves and summary statistics.
+* `make_paper4_fig1.py` — Standalone script reproducing the theoretical and empirical data collapse curves and summary statistics.
 
 ---
 
