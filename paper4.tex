@@ -75,7 +75,8 @@ Consider a local causal diamond of spatial radius $\ell \ll R_{\mathrm{curv}}$ i
     \begin{equation}
         g_{\mathrm{hor}} = d + 1.
     \end{equation}
-    By the Quantum Null Energy Condition (QNEC) saturation balance across all active channels, the effective gravitational stiffness $\mu_d(z) \equiv \Gamma_d(z)^{-1}$ scales inversely with the active channel multiplicity, fixing the zero-acceleration limit uniquely to
+    By the Quantum Null Energy Condition (QNEC) saturation balance ($\delta S_{\mathrm{gen}} = 0$) at the Unruh horizon temperature $T_0 = \hbar a_0 / (2\pi c k_B)$, modular energy equipartition allocates an equal thermal weight $\frac{1}{2}k_B T_0$ to each active Gaussian channel across the Wald--Zoupas boundary charge. Consequently, the effective gravitational stiffness $\mu_d(z) \equiv \Gamma_d(z)^{-1}$ per spatial direction scales inversely with the total active multiplicity, fixing the zero-acceleration limit uniquely to
+
     \begin{multline}
     \lim_{z \to 0} \mu_d(z) = \frac{g_{\mathrm{bulk}}}{g_{\mathrm{hor}}} = \frac{d}{d+1}, \\
     \Gamma_{\mathrm{th}}(d) = \frac{d+1}{d}.
@@ -83,16 +84,15 @@ Consider a local causal diamond of spatial radius $\ell \ll R_{\mathrm{curv}}$ i
 \end{multline}
     For $d = 3$ spatial dimensions, Eq.~(\ref{eq:bc_low}) yields $\mu_3(0) = 3/4$ and $\Gamma_{\mathrm{th}} = 4/3$ with zero tunable parameters.
 \end{enumerate}
-
 \subsection{Minimal $[1/1]$ Rational Uniqueness}
-
-Having fixed both asymptotic boundary conditions—Eqs.~(\ref{eq:bc_high}) and (\ref{eq:bc_low})—from symmetry counting alone, we seek the transition function $\mu_d(z)$ that connects the two regimes without introducing any auxiliary mass scales, arbitrary shape exponents $\alpha$, or additional dynamical fields. By analyticity in the single dimensionless invariant $z = g_{\mathrm{bar}}/a_0(\Theta)$, the unique minimal-degree rational function (the $[1/1]$ Pad\'e approximant) satisfying $\mu_d(0) = d/(d+1)$ and $\mu_d(\infty) = 1$ with unit crossover scale ($z = 1$) is
+Having fixed both asymptotic boundary conditions—Eqs.~(\ref{eq:bc_high}) and (\ref{eq:bc_low})—from symmetry counting and modular equipartition, we determine the transition function $\mu_d(z)$ across intermediate scales. Because each entanglement bit on the causal diamond boundary occupies a two-state Hilbert space (localized bulk state versus delocalized horizon edge mode) with no intermediate mass scales or additional dynamical fields, the steady-state $2\times 2$ linear-response Green's function is strictly a first-order rational function (the minimal $[1/1]$ Pad\'e approximant). Furthermore, thermal balance between the local Unruh temperature $T_{\mathrm{bar}} = \hbar g_{\mathrm{bar}}/(2\pi c k_B)$ and the horizon temperature $T_0$ uniquely locks the crossover point at $T_{\mathrm{bar}}/T_0 = z = 1$ without free parameters:
 \begin{multline}
     \mu_d(z) = \frac{\frac{d}{d+1} + z}{1 + z} \\
     = \frac{d + (d+1)z}{(d+1)(1+z)}.
     \label{eq:mu_unique_pade}
 \end{multline}
-Unlike phenomenological MOND interpolating families that require ad-hoc exponents to fit galactic rotation curves, Eq.~(\ref{eq:mu_unique_pade}) contains zero free parameters: its endpoints are locked by ADM edge-mode counting, and its functional form is uniquely selected by rational minimality.
+Unlike phenomenological MOND interpolating families that require ad-hoc shape exponents $\alpha$ to fit galactic rotation curves, Eq.~(\ref{eq:mu_unique_pade}) is uniquely fixed by two-state linear response and temperature-scale invariance.
+
 
 Defining the dimensionless gradient invariant $Y \equiv z^2$, the covariant Euler--Lagrange equation requires $\partial \mathcal{F}_{\mathrm{grad}}^{(D)}(Y)/\partial Y = \mu_d(\sqrt{Y})$. Integrating with respect to $Y = 2z\,dz$ from $z=0$ yields
 \begin{align}
