@@ -2,10 +2,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25451469.svg)](https://doi.org/10.5281/zenodo.25451469)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-v1.4.0-blue.svg)](https://github.com/luhne-1/ccg-statistical-mechanics-universality/releases/tag/v1.4.0)
+[![Version](https://img.shields.io/badge/version-v1.4.1-blue.svg)](https://github.com/luhne-1/ccg-statistical-mechanics-universality/releases/tag/v1.4.1)
 
 **Author:** Kazuhide Nagata (Independent Researcher)  
-**Preprint / Manuscript:** `paper4.pdf` (`paper4.tex`, v1.4.0)  
+**Preprint / Manuscript:** `paper4.pdf` (`paper4.tex`, v1.4.1)  
 **Primary Archive (Zenodo):** [10.5281/zenodo.25451469](https://doi.org/10.5281/zenodo.25451469)
 
 ---
