@@ -14,7 +14,7 @@
 
 This repository contains the manuscript, reproducible Python simulation scripts, and verification figures for **Paper IV** of the *Computational Complexity Gravity (CCG 2.0)* pentalogy.
 
-In **v1.4.0**, we eliminate all phenomenological channel ansätze and ad-hoc thermodynamic weightings by deriving the bounded transition function $\mu_d(z)$ and saturation ceiling $\Gamma_{\mathrm{th}}(d) = (d+1)/d$ in $D = d+1$ spacetime dimensions from two first-principles steps:
+In **v1.4.1**, we eliminate all phenomenological channel ansätze and ad-hoc thermodynamic weightings by deriving the bounded transition function $\mu_d(z)$ and saturation ceiling $\Gamma_{\mathrm{th}}(d) = (d+1)/d$ in $D = d+1$ spacetime dimensions from two first-principles steps:
 1. **ADM Constraints & Boundary Edge-Mode Counting:** Canonical Arnowitt–Deser–Misner (ADM) constraints restrict high-acceleration ($z \gg 1$) bulk gravitational coupling to $g_{\mathrm{bulk}} = d$ spatial channels ($\mu_d(\infty) = 1$), while breaking normal diffeomorphism invariance across the null horizon of a local causal diamond ($z \ll 1$) activates one physical boundary edge mode (the scalar khronon fluctuation $\theta$), yielding $g_{\mathrm{hor}} = d + 1$ and $\mu_d(0) = d/(d+1)$ ($\Gamma_{\mathrm{th}} = 4/3$ for $d=3$).
 2. **Minimal $[1/1]$ Rational Uniqueness:** Without introducing auxiliary mass scales or free shape exponents, the unique minimal-degree rational function ($[1/1]$ Padé approximant) connecting both symmetry-locked endpoints is
    $$\mu_d(z) = \frac{d + (d+1)z}{(d+1)(1+z)}.$$
@@ -32,7 +32,7 @@ $$\tilde{\eta}(\tilde{z}) = (1 + \tilde{z})^{-1}, \qquad \tilde{z} \equiv \frac{
 
 ---
 
-## Changelog (v1.4.0)
+## Changelog (v1.4.1)
 
 * **Theoretical Upgrade (Appendix A & Section II):** Replaced the earlier maximum-entropy flux ansatz with a parameter-free derivation based on canonical ADM constraints, covariant phase-space boundary edge modes ($g_{\mathrm{bulk}} = d \to g_{\mathrm{hor}} = d+1$), and minimal $[1/1]$ Padé rational uniqueness.
 * **Formatting & Cross-References:** Resolved equation overflow in Appendices A and B, standardized acknowledgments layout, and verified full cross-referencing across Papers I–V.
