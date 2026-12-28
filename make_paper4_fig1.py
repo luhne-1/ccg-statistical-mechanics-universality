@@ -131,9 +131,9 @@ ax2.scatter(z_tilde, eta_obs, s=4, alpha=0.12, color='steelblue',
             label='SPARC Individual Points ($N=3,389$)')
 ax2.errorbar(bin_centers, eta_med, yerr=eta_err, fmt='o', color='navy',
              markersize=5.5, capsize=3, lw=1.2, label='SPARC Binned Median ($\pm 1\sigma$)')
-ax2.errorbar([0.214], [0.824], yerr=[0.140], fmt='s', color='crimson',
+ax2.errorbar([0.214], [0.802], yerr=[0.130], fmt='s', color='crimson',
              markersize=7.5, capsize=4, lw=1.5, zorder=10,
-             label=r'Gaia DR4 Wide Binaries ($+6.24\sigma$)')
+             label=r'Gaia DR4 Wide Binaries ($+6.50\sigma$)')
 ax2.plot(zt_grid, eta_master, 'k-', lw=2.4,
          label=r'Universal Master Curve: $(1 + \tilde{z})^{-1}$')
 
